@@ -1,0 +1,2 @@
+password = “Admin@123456”
+AK = "AKIA123456789ABCDE"
